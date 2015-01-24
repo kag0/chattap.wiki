@@ -1,5 +1,5 @@
     {
-      "method": "update",
+      "method": "poll",
       "id": 913628074,
       "jsonrpc": "2.0",
       "params": {

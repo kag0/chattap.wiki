@@ -10,6 +10,7 @@
 Updates get new messages using long polling (and therefore TCP). head is the hash(in the hash chain) of the newest message the client has received.
 
 responds with
+
      {
        "id": 913628074,
        "jsonrpc": "2.0",
